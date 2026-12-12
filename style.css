@@ -1,0 +1,105 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #2b2330;
+  line-height: 1.7;
+  background: #ffffff;
+}
+
+.container { width: 88%; max-width: 980px; margin: auto; }
+
+a { color: inherit; }
+
+/* ---------- Header ---------- */
+header {
+  background: #c2255c;            /* one main colour */
+  color: #fff;
+  padding: 46px 20px;
+}
+header .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+header h1 { font-size: 30px; letter-spacing: .3px; }
+header p { font-size: 16px; opacity: .92; margin-top: 4px; max-width: 46ch; }
+header .give {
+  background: #fff; color: #c2255c; padding: 11px 22px;
+  border-radius: 4px; text-decoration: none; font-weight: 700; white-space: nowrap;
+}
+
+/* ---------- Navigation ---------- */
+nav { background: #2b2330; }
+nav .container { display: flex; flex-wrap: wrap; }
+nav a {
+  color: #eee; text-decoration: none; padding: 13px 16px; font-size: 15px;
+}
+nav a:hover { color: #ff9ebf; }
+
+/* ---------- Section basics ---------- */
+section { padding: 50px 0; }
+.alt { background: #faf6f8; }
+h2 { font-size: 25px; color: #2b2330; margin-bottom: 6px; }
+.lead { color: #6b6470; margin-bottom: 28px; }
+.about p { max-width: 70ch; }
+
+/* ---------- Work in action (illustrations) ---------- */
+.cards { display: flex; flex-wrap: wrap; gap: 22px; }
+.card {
+  flex: 1 1 300px; background: #fff; border: 1px solid #ecdfe6;
+  border-radius: 8px; overflow: hidden;
+}
+.card svg { width: 100%; height: 200px; display: block; }
+.card .text { padding: 16px 18px; }
+.card h3 { font-size: 18px; margin-bottom: 4px; color: #c2255c; }
+.card p { color: #6b6470; font-size: 15px; }
+
+/* ---------- Projects ---------- */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.project {
+  background: #fff; border: 1px solid #ecdfe6; border-left: 5px solid #c2255c;
+  border-radius: 6px; padding: 18px 20px;
+}
+.project h3 { font-size: 18px; margin-bottom: 4px; }
+.project p { color: #6b6470; font-size: 15px; }
+/* one accent colour per project */
+.p1 { border-left-color: #c2255c; } .p1 h3 { color: #c2255c; }
+.p2 { border-left-color: #2563eb; } .p2 h3 { color: #2563eb; }
+.p3 { border-left-color: #109b8f; } .p3 h3 { color: #109b8f; }
+.p4 { border-left-color: #7048c4; } .p4 h3 { color: #7048c4; }
+.p5 { border-left-color: #1f9d57; } .p5 h3 { color: #1f9d57; }
+.p6 { border-left-color: #e07b1a; } .p6 h3 { color: #e07b1a; }
+
+/* ---------- Impact ---------- */
+.impact-grid { display: flex; flex-wrap: wrap; gap: 18px; }
+.impact-box { flex: 1 1 260px; background: #fff; border: 1px solid #ecdfe6; border-radius: 6px; padding: 20px; }
+.impact-box h3 { color: #7048c4; margin-bottom: 4px; font-size: 18px; }
+.impact-box p { color: #6b6470; font-size: 15px; }
+
+/* ---------- Join ---------- */
+.join { background: #c2255c; color: #fff; }
+.join h2 { color: #fff; }
+.join p { opacity: .95; margin-bottom: 20px; max-width: 60ch; }
+.btn {
+  display: inline-block; background: #fff; color: #c2255c; text-decoration: none;
+  padding: 11px 22px; border-radius: 4px; font-weight: 700; margin: 5px 8px 5px 0;
+}
+.btn:hover { background: #2b2330; color: #fff; }
+
+/* ---------- Footer ---------- */
+footer { background: #2b2330; color: #cfc8d6; padding: 26px 0; text-align: center; font-size: 14px; }
+footer .tags { margin: 8px 0; color: #ff9ebf; }
+
+@media (max-width: 760px) {
+  .grid { grid-template-columns: 1fr; }
+  header .container { flex-direction: column; align-items: flex-start; }
+}
+
+/* Interactive features */
+button { font: inherit; cursor: pointer; border: 0; }
+[hidden] { display: none !important; }
+input, select { display: block; width: 100%; max-width: 460px; padding: 10px; margin: 6px 0 14px; border: 1px solid #aaa; border-radius: 5px; font: inherit; background: #fff; color: #2b2330; }
+#volunteerForm { margin-top: 20px; padding: 20px; border: 1px solid #fff; border-radius: 8px; }
+#backTop { position: fixed; bottom: 20px; right: 20px; background: #2b2330; color: white; padding: 10px 16px; border-radius: 6px; }
+body.dark { background: #201b25; color: #f4edf4; }
+.dark .alt { background: #302936; }
+.dark .card, .dark .project, .dark .impact-box { background: #382f40; border-color: #77677b; }
+.dark h2, .dark .lead, .dark .card p, .dark .project p, .dark .impact-box p { color: #f4edf4; }
+.dark .card h3, .dark .project h3, .dark .impact-box h3 { color: #ffb5d0; }
